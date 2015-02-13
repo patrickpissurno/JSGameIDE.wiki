@@ -1,0 +1,61 @@
+#Drawing related
+The bellow functions are used to do drawing related stuff. These functions should only be called inside a _draw_ event.
+
+***
+
+###  Screen Clear:
+The _screen_clear_ function is used to clean the canvas.  
+Example: `screen_clear();`
+
+###  Draw Text:
+The _drawText_ function is used to draw a _string_ into the canvas.  
+Example: `drawText(x,y,string); //Draws the variable "string", in the position (x,y)`
+
+###  Draw Sprite:
+The _drawSprite_ function is used to draw a _sprite_ into the canvas.  
+Example: `drawSprite(x,y,spr); //Draws the variable "spr", in the position (x,y)`  
+
+#Instance related
+The bellow functions are used to do instance related stuff. These functions could be called inside any event.
+
+***
+
+###  Instance Create:
+The _instance_create_ function is used to instantiate an _object_. This function returns a reference to the instance.  
+Example 1: `instance_create(x,y,obj_player); //Instantiates the object "obj_player", in the position (x,y)`  
+Example 2: `this.myPlayer = instance_create(x,y,obj_player);`  
+
+#Room related
+The bellow functions are used to do room related stuff. These functions could be called inside any event.
+
+***
+
+###  Room Goto:
+The _room_goto_ function is used change from the current room, to another one.  
+Example: `room_goto(r_lvl2); //Changes from the current room, to the room "r_lvl2"`  
+
+#Math related
+The bellow functions are used to do math related stuff. These functions could be called inside any event.
+
+***
+
+###  Floor:
+The _Math.floor_ function is used to round down a number.  
+Example: `Math.floor(1.9); //Will return 1`  
+
+###  Round:
+The _Math.round_ function is used to round a number to the nearest integer.  
+Example 1: `Math.round(1.7); //Will return 2`  
+Example 2: `Math.round(1.4); //Will return 1`  
+
+###  Ceil:
+The _Math.ceil_ function is used to round up a number.  
+Example: `Math.ceil(1.1); //Will return 2`  
+
+###  Random Range:
+The _randomRange_ function is used to generate a random number between two values.  
+Example: `randomRange(0,10); //Will return a number between 0 and 10`  
+
+###  Abs:
+The _Math.abs_ function is used to remove the signal of a number.  
+Example: `Math.abs(-10); //Will return 10`  
