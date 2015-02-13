@@ -1,2 +1,2 @@
-![GPL V3 License](http://www.gnu.org/graphics/gplv3-127x51.png)
+![GPL V3 License](http://www.gnu.org/graphics/gplv3-88x31.png)
 JSGameIDE by Patrick Pissurno is licensed under a GNU General Public License, version 3, except for commercial usage, which is strictly FORBIDDEN.
