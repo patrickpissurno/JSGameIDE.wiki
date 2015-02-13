@@ -1,5 +1,5 @@
 #Drawing related
-The bellow functions are used to do drawing related stuff. These functions should only be called inside a _draw_ event.
+The below functions are used to do drawing related stuff. These functions should only be called inside a _draw_ event.
 
 ***
 
@@ -16,7 +16,7 @@ The _drawSprite_ function is used to draw a _sprite_ into the canvas.
 Example: `drawSprite(x,y,spr); //Draws the variable "spr", in the position (x,y)`  
 
 #Instance related
-The bellow functions are used to do instance related stuff. These functions could be called inside any event.
+The below functions are used to do instance related stuff. These functions could be called inside any event.
 
 ***
 
@@ -26,16 +26,16 @@ Example 1: `instance_create(x,y,obj_player); //Instantiates the object "obj_play
 Example 2: `this.myPlayer = instance_create(x,y,obj_player);`  
 
 #Room related
-The bellow functions are used to do room related stuff. These functions could be called inside any event.
+The below functions are used to do room related stuff. These functions could be called inside any event.
 
 ***
 
 ###  Room Goto:
-The _room_goto_ function is used change from the current room, to another one.  
-Example: `room_goto(r_lvl2); //Changes from the current room, to the room "r_lvl2"`  
+The _room_goto_ function is used to change from the current room, to another one.  
+Example: `room_goto(r_lvl2); //Changes, from the current room, to the room "r_lvl2"`  
 
 #Math related
-The bellow functions are used to do math related stuff. These functions could be called inside any event.
+The below functions are used to do math related stuff. These functions could be called inside any event.
 
 ***
 
@@ -44,7 +44,7 @@ The _Math.floor_ function is used to round down a number.
 Example: `Math.floor(1.9); //Will return 1`  
 
 ###  Round:
-The _Math.round_ function is used to round a number to the nearest integer.  
+The _Math.round_ function is used to round a number to its nearest integer.  
 Example 1: `Math.round(1.7); //Will return 2`  
 Example 2: `Math.round(1.4); //Will return 1`  
 
