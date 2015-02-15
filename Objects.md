@@ -4,20 +4,28 @@ All the properties of a given object are accessed by `this.propertyName`.
 ***
 
 ###  X:
-The _x_ property is the horizontal position of the given object, in the canvas.  
+The _x_ property is the horizontal position of the given object, in the screen.  
 Example: `this.x = 10;`
 
 ###  Y:
-The _y_ property is the vertical position of the given object, in the canvas.  
+The _y_ property is the vertical position of the given object, in the screen.  
 Example: `this.y = 20;`
 
+###  Width:
+The _width_ property is the horizontal size of the given object, in the screen. If the object has a sprite, it will automatically be defined to its width. Otherwise it will be defined to zero.  
+Example: `console.log(this.width); //Will return, for example, 32.`
+
+###  Width:
+The _height_ property is the horizontal size of the given object, in the screen. If the object has a sprite, it will automatically be defined to its height. Otherwise it will be defined to zero.  
+Example: `console.log(this.height); //Will return, for example, 64.`
+
 ###  Hspeed:
-The _hspeed_ property is the horizontal speed, per frame, of the given object.  
+The _hspeed_ property is the horizontal speed, per frame, of the given screen.  
 (Right is positive, left is negative)  
 Example: `this.hspeed = 2;`
 
 ###  Vspeed:
-The _vspeed_ property is the vertical speed, per frame, of the given object.  
+The _vspeed_ property is the vertical speed, per frame, of the given screen.  
 (Down is positive, up is negative)  
 Example: `this.vspeed = -2;`
 
