@@ -34,6 +34,10 @@ The below functions are used to do room related stuff. These functions could be 
 The _room_goto_ function is used to change from the current room, to another one.  
 Example: `room_goto(r_lvl2); //Changes, from the current room, to the room "r_lvl2"`  
 
+###  Room Go Back:
+The _room_goback_ function is used to change from the current room, to its previous.  
+Example: `room_goback(); //Changes the room to, for example, "r_lvl1"`  
+
 #Math related
 The below functions are used to do math related stuff. These functions could be called inside any event.
 
