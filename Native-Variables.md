@@ -27,6 +27,18 @@ Example: `console.log(room_actual.camera.width); //Will return, for example, 800
 The _camera.height_ variable is the vertical size of the camera (aka view).  
 Example: `console.log(room_actual.camera.height); //Will return, for example, 600`  
 
+###  Mouse X*:
+The _mouse.x_ variable is the horizontal position of the mouse on the screen. It will vary from 0 to the camera's width.  
+Example: `console.log(mouse.x); //Will return, for example, 0`  
+
+###  Mouse Y*:
+The _mouse.x_ variable is the vertical position of the mouse on the screen. It will vary from 0 to the camera's height.  
+Example: `console.log(mouse.y); //Will return, for example, 200`  
+
+###  Mouse Pressed:
+The _camera.pressed_ variable represents whether the mouse is pressed.  
+Example: `console.log(mouse.pressed); //Will return, for example, true`  
+
 ###  Game FPS*:
 The _gameFPS_ variable returns the current rate of frames per second, of the game.  
 Example: `console.log(gameFPS); //Will return, for example, 60`  
