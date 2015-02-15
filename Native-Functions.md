@@ -25,6 +25,20 @@ The _instance_create_ function is used to instantiate an _object_. This function
 Example 1: `instance_create(x,y,obj_player); //Instantiates the object "obj_player", in the position (x,y)`  
 Example 2: `this.myPlayer = instance_create(x,y,obj_player);`  
 
+###  Check Collision Object:
+The _check_collision_object_ function is used to check whether a instance is colliding with any of the instances of an _object_. This function performs an action each time a instance is hit.  
+Example:
+```
+//Checks the collision between this instance and all the instances of the
+//object "o_enemy", then destroys the instance (who collided)  and adds 1
+//to the "global.score" variable for each instance who collided.
+check_collision_object(this,"o_enemy",function(i)
+{
+    room_actual.o_enemy[i].destroy();
+    global.score++;
+});
+```
+
 #Room related
 The below functions are used to do room related stuff. These functions could be called inside any event.
 
