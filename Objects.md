@@ -31,7 +31,31 @@ Example: `this.vspeed = -2;`
 
 ###  Sprite:
 The _sprite_ property is the main sprite (picture) of the given object.  
-Example: `this.sprite = spr_enemy;`
+Example: `this.sprite = spr_enemy;`  
+Example 2: `drawSprite(10,20,spr_player[0]); //Will draw the frame 0 of spr_player`  
+
+###  Sprite Length:
+The _sprite.length_ property is the number of frames in the sprite of a given object.  
+Example: `console.log(this.sprite.length); //Will return, for example, 3`  
+
+###  Image Index:
+The _imageIndex_ property is the current frame of the sprite of an instance.  
+Example: `console.log(this.imageIndex); //Will return, for example, 2`  
+
+###  Image Speed:
+The _imageSpeed_ property is the current animation speed of an instance.  
+Example: `console.log(this.imageSpeed); //Will return, for example, 1`  
+PS: If the speed is negative the animation will run backwards.  
+
+###  Alpha:
+The _alpha_ property is how transparent this instance will draw its sprite.  
+Example: `this.alpha=0.5; //The autoDraw will draw this instance with 50% opacity`  
+PS: The alpha values range is from 0 to 1.  
+
+###  Angle:
+The _angle_ property is how much rotated this instance will draw its sprite.  
+Example: `this.angle=90 //The autoDraw will draw this instance with a 90 degrees rotation to the right`  
+PS: The angle unit is degrees and its range is from 0 to 360.  
 
 ###  Auto Draw:
 The _autoDraw_ property is a boolean which represents whether the given object should automatically draw itself.  
@@ -59,14 +83,26 @@ The _create_ event is called when any object instance is created. This event is 
 ###  Update:
 The _update_ event is called every frame. The main usage of this event is to do the mechanics, in general.
 
-###  Draw:
+###  Draw:  
 The _draw_ event is called every frame, after the update event. The main usage is to do the drawings.  
 _Observation: The automatic draw runs before the draw event._  
 
-###  Key Pressed:
+###  Key Pressed:  
 The _keyPressed_ event is called when any key of the keyboard is pressed. This event returns the variable _event_, which is used to determine which key has been pressed.  
-Example: `if(event.keyCode == vk_enter){this.score += 1;}`
+Example: `if(event.keyCode == vk_enter){this.score += 1;}`  
 
-###  Key Released:
+###  Key Released:  
 The _keyReleased_ event is called when any key of the keyboard is released. This event returns the variable _event_, which is used to determine which key has been released.  
-Example: `if(event.keyCode == vk_enter){console.log("Enter was released!");}`
+Example: `if(event.keyCode == vk_enter){console.log("Enter was released!");}`  
+
+###  Mouse Pressed:  
+The _mousePressed_ event is called when someone presses the mouse over the object.  
+Example: `this.imageIndex +=1;`  
+
+###  Mouse Released:  
+The _mouseReleased_ event is called when someone who pressed the mouse (over the object) releases it.  
+Example: `console.log("You just released me :D");`  
+
+###  Destroy:  
+The _destroy_ event is called one frame after someone calls the _destroy_ method of a instance. After the execution of this event, the instance is permanently deleted.  
+Example: `console.log("I died :(");`  
