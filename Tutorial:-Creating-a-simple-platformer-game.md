@@ -221,5 +221,7 @@ Finally it's time to go back to the room editor and finish the level (tip: use t
 ### Conclusion:  
 Hope you enjoyed the tutorial. Hope you enjoyed my IDE. Feel free to create what you want with it. If you want to, just send me an email with what you did :P I'll be so happy playing your games. Good work, have fun.  
   
+I'm not the author of this sprites, I just found them on Google. So, don't use them if you want to publish your game, just use as a placeholder.  
+  
 Assets: [https://www.mediafire.com/?2vheyn7xv4dbaej](https://www.mediafire.com/?2vheyn7xv4dbaej)  
 Project: [https://www.mediafire.com/?n9daqv48xw8lh7o](https://www.mediafire.com/?n9daqv48xw8lh7o)
