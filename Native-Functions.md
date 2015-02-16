@@ -15,6 +15,11 @@ Example: `drawText(x,y,string); //Draws the variable "string", in the position (
 The _drawSprite_ function is used to draw a _sprite_ into the canvas.  
 Example: `drawSprite(x,y,spr); //Draws the variable "spr", in the position (x,y)`  
 
+###  Draw Sprite Extended:
+The _drawSpriteExt_ function is used to draw a _sprite_ into the canvas with more options.  
+Example: `drawSpriteExt(x,y,width,height,spr,angle); //Draws the variable "spr", in the position (x,y), with a custom angle.`  
+PS: The _width_ and _height_ parameters are necessary and must be equals to the sprite ones (otherwise you might expect alignment bugs).
+
 #Instance related
 The below functions are used to do instance related stuff. These functions could be called inside any event.
 
