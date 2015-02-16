@@ -20,6 +20,10 @@ The _drawSpriteExt_ function is used to draw a _sprite_ into the canvas with mor
 Example: `drawSpriteExt(x,y,width,height,spr,angle); //Draws the variable "spr", in the position (x,y), with a custom angle.`  
 PS: The _width_ and _height_ parameters are necessary and must be equals to the sprite ones (otherwise you might expect alignment bugs).
 
+###  Draw Set Alpha:
+The _draw_set_alpha_ function is used to set the opacity that the _draw functions_ will use to draw.  
+Example: `draw_set_alpha(0.4); //Sets the drawing alpha to 40%`  
+
 #Instance related
 The below functions are used to do instance related stuff. These functions could be called inside any event.
 
