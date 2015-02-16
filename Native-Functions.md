@@ -82,3 +82,7 @@ Example: `randomRange(0,10); //Will return a number between 0 and 10`
 ###  Abs:
 The _Math.abs_ function is used to remove the signal of a number.  
 Example: `Math.abs(-10); //Will return 10`  
+
+###  Sign:
+The _Math.sign_ function is used to return the signal of a number.  
+Example: `Math.sign(-194); //Will return -1`  
