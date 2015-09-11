@@ -76,7 +76,7 @@ if(this.jumped)
     {
         if(this.jumped)
         {
-            his.vspeed = 0;
+            this.vspeed = 0;
             this.jumped = false;
         }
     });
