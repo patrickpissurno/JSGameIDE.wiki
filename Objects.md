@@ -16,7 +16,7 @@ The _width_ property is the horizontal size of the given object, in the screen. 
 Example: `console.log(this.width); //Will return, for example, 32.`
 
 ###  Height:
-The _height_ property is the horizontal size of the given object, in the screen. If the object has a sprite, it will automatically be defined to its height. Otherwise it will be defined to zero.  
+The _height_ property is the vertical size of the given object, in the screen. If the object has a sprite, it will automatically be defined to its height. Otherwise it will be defined to zero.  
 Example: `console.log(this.height); //Will return, for example, 64.`
 
 ###  Hspeed:
