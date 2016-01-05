@@ -1,24 +1,24 @@
 ## Working with JSGameIDE
 - Basics
- - [Downloading and Installing](../Downloading-and-Installing)
+ - [Downloading and Installing](https://github.com/patrickpissurno/JSGameIDE/wiki/Downloading-and-Installing)
  - Getting Started
  - Learning the interface
 - Tutorials
- - [Creating a simple platformer](../Tutorial:-Creating-a-simple-platformer-game)
+ - [Creating a simple platformer](https://github.com/patrickpissurno/JSGameIDE/wiki/Tutorial:-Creating-a-simple-platformer-game)
 
 ## Scripting API
 - Introduction
  - Component Overview
- - [Global variables](../Global-variables)
- - [Global methods](../Global-methods)
+ - [Global variables](https://github.com/patrickpissurno/JSGameIDE/wiki/Global-variables)
+ - [Global methods](https://github.com/patrickpissurno/JSGameIDE/wiki/Global-methods)
 - Objects
- - [Properties](../Object-Properties)
- - [Methods](../Object-methods)
- - [Events](../Object-events)
+ - [Properties](https://github.com/patrickpissurno/JSGameIDE/wiki/Object-Properties)
+ - [Methods](https://github.com/patrickpissurno/JSGameIDE/wiki/Object-methods)
+ - [Events](https://github.com/patrickpissurno/JSGameIDE/wiki/Object-events)
 - Sprites
 - Rooms
  - Properties
  - Methods
  - Events
 - Misc
- - [Key code list](../Key code list)
+ - [Key code list](https://github.com/patrickpissurno/JSGameIDE/wiki/Key code list)
