@@ -1,7 +1,7 @@
 Hi! I am Patrick Pissurno and I'm also the creator of this IDE. Today I will teach you to create a simple platformer game, from the beginning. Hope you like it :D  
 
 ### Prerequisites:
-Before we start developping some cool stuff we first need down download the latest version of the IDE (which you can find inside the Binaries folder. Make sure you download all the files, not only the .exe one) and, if you want to, [this assets pack](https://www.mediafire.com/?2vheyn7xv4dbaej).  
+Before we start developping some cool stuff we first need down download [the latest version of the IDE](https://github.com/patrickpissurno/JSGameIDE/releases/download/Update3-pre/JSGameIDE_Update3.1_Preview.zip) and, if you want to, [this assets pack](https://www.mediafire.com/?2vheyn7xv4dbaej).  
 
 ### First Step:
 So, let's start! First open the IDE and create a new project. After, let's create some sprites.  
