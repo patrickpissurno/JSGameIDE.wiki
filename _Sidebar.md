@@ -1,4 +1,4 @@
-**Working with JSGameIDE**
+## Working with JSGameIDE
 - Basics
  - [Downloading and Installing](home)
  - Getting Started
@@ -6,7 +6,7 @@
 - Tutorials
  - [Creating a simple platformer](https://github.com/patrickpissurno/JSGameIDE/wiki/Tutorial:-Creating-a-simple-platformer-game)
 
-**Scripting API**
+## Scripting API
 - Introduction
  - Component Overview
  - Global variables
