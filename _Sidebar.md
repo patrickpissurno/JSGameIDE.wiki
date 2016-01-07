@@ -8,7 +8,7 @@
 
 ## Scripting API
 - Introduction
- - Component Overview
+ - [Component Overview](https://github.com/patrickpissurno/JSGameIDE/wiki/Component-Overview)
  - [Global variables](https://github.com/patrickpissurno/JSGameIDE/wiki/Global-variables)
  - [Global methods](https://github.com/patrickpissurno/JSGameIDE/wiki/Global-methods)
 - [Objects](https://github.com/patrickpissurno/JSGameIDE/wiki/Objects)
