@@ -15,7 +15,7 @@
  - [Properties](https://github.com/patrickpissurno/JSGameIDE/wiki/Object-Properties)
  - [Methods](https://github.com/patrickpissurno/JSGameIDE/wiki/Object-methods)
  - [Events](https://github.com/patrickpissurno/JSGameIDE/wiki/Object-events)
-- Sprites
+- [Sprites](https://github.com/patrickpissurno/JSGameIDE/wiki/Sprites)
 - Rooms
  - Properties
  - Methods
