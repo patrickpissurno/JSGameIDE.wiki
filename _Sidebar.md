@@ -2,7 +2,7 @@
 - Basics
  - [Downloading and Installing](https://github.com/patrickpissurno/JSGameIDE/wiki/Downloading-and-Installing)
  - [Getting Started](https://github.com/patrickpissurno/JSGameIDE/wiki/Getting-Started)
- - Learning the interface
+ - [Learning the interface](https://github.com/patrickpissurno/JSGameIDE/wiki/Learning-the-interface)
 - Tutorials
  - [Creating a simple platformer](https://github.com/patrickpissurno/JSGameIDE/wiki/Tutorial:-Creating-a-simple-platformer-game)
 
