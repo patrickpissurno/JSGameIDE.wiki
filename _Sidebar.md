@@ -11,7 +11,7 @@
  - Component Overview
  - [Global variables](https://github.com/patrickpissurno/JSGameIDE/wiki/Global-variables)
  - [Global methods](https://github.com/patrickpissurno/JSGameIDE/wiki/Global-methods)
-- Objects
+- [Objects](https://github.com/patrickpissurno/JSGameIDE/wiki/Objects)
  - [Properties](https://github.com/patrickpissurno/JSGameIDE/wiki/Object-Properties)
  - [Methods](https://github.com/patrickpissurno/JSGameIDE/wiki/Object-methods)
  - [Events](https://github.com/patrickpissurno/JSGameIDE/wiki/Object-events)
