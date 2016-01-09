@@ -20,5 +20,6 @@
  - Properties
  - Methods
  - Events
+- Sounds
 - Misc
  - [Key code list](https://github.com/patrickpissurno/JSGameIDE/wiki/Key code list)
