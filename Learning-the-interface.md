@@ -3,7 +3,7 @@ Learning the interface is an important step to a deeper understanding of the IDE
 ![The Main Window](http://i.imgur.com/Aiunzu7.jpg)
 
 ### The Components View
-Any project is subdivided into a bunch of components and they all are in the Components View. There are 5 types of components: Sprites, Objects, Rooms, Scripts and Audio (not implemented yet). For a deeper look around Components, take a look at [this page]().
+Any project is subdivided into a bunch of components and they all are in the Components View. There are 5 types of components: Sprites, Objects, Rooms, Scripts and Sounds. For a deeper look around Components, take a look at [this page]().
 
 ![The Components View](http://i.imgur.com/qC2qrv1.png)
 
