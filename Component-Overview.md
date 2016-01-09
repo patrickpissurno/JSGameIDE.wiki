@@ -1,4 +1,4 @@
-There are five types of components: Sprite, [Object](https://github.com/patrickpissurno/JSGameIDE/wiki/Objects), Room, Script and Audio. Those are the pieces that you'll be using to create your game. So, first, let's take a look at them.
+There are five types of components: Sprite, [Object](https://github.com/patrickpissurno/JSGameIDE/wiki/Objects), Room, Script and Sound. Those are the pieces that you'll be using to create your game. So, first, let's take a look at them.
 
 ### Sprites
 Sprites are the Images that you use on your game.
