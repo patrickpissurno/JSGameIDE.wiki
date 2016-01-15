@@ -9,15 +9,19 @@ Example: `screen_clear();`
 
 ###  Draw Text:
 The _drawText_ function is used to draw a _string_ into the canvas.  
-Example: `drawText(x,y,string); //Draws the variable "string", in the position (x,y)`
+Example: `drawText(x, y, string); //Draws the variable "string", in the position (x,y)`
 
 ###  Draw Sprite:
 The _drawSprite_ function is used to draw a _sprite_ into the canvas.  
-Example: `drawSprite(x,y,spr); //Draws the variable "spr", in the position (x,y)`  
+Example: `drawSprite(x, y, spr); //Draws the variable "spr", in the position (x,y)`  
 
 ###  Draw Sprite Extended:
 The _drawSpriteExt_ function is used to draw a _sprite_ into the canvas with more options.  
-Example: `drawSpriteExt(x,y,width,height,spr,angle); //Draws the variable "spr", in the position (x,y), with a custom angle.`  
+Example:
+```javascript
+//Draws the frame "id" of the sprite "spr", in the position (x,y), with a custom angle (in degrees) and a scale of scaleX and scaleY (where 1 is the default value).
+drawSpriteExt(x, y, width, height, spr[Math.round(id)], angle, scaleX, scaleY);
+```
 PS: The _width_ and _height_ parameters are necessary and must be equals to the sprite ones (otherwise you might expect alignment bugs).
 
 ###  Draw Set Alpha:
