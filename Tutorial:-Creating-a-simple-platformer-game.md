@@ -19,7 +19,7 @@ So, let's open the Create Event and define some variables:
 `this.jumped=false; //This will be used to control whether the player is jumping or not`  
   
 Now it's the turn of the Key Pressed event:  
-```
+```javascript
 switch(event.keyCode)
 {
     case vk_left:
@@ -40,7 +40,7 @@ switch(event.keyCode)
 ```
   
 Everything that is pressed sometime will be released, so let's do it (Key Released):  
-```
+```javascript
 switch(event.keyCode)
 {
     case vk_left:
@@ -51,7 +51,7 @@ switch(event.keyCode)
 ```  
   
 Well done, let's make the animation speed changes if the player is moving horizontally and stop if its hspeed reach 0:  
-```
+```javascript
 /*Let's make the animation speed changes if the player is moving*/
 this.imageSpeed = Math.sign(this.hspeed);
 ```
@@ -66,13 +66,13 @@ All done, let's return to the player.
   
 ### Forth step:  
 Back to the player and it's time to make the gravity! Let's add this to the update event:  
-```
+```javascript
 /*Our OP gravity code*/
 if(this.jumped)
 {
     if(this.vspeed<10)
         this.vspeed+=0.4;
-    check_collision_object(this,"o_ground",function(i)
+    check_collision_object(this,"o_ground",function(other)
     {
         if(this.jumped)
         {
@@ -83,7 +83,7 @@ if(this.jumped)
 }
 ```  
 Now let's make the sprite change if you walk to the left or to the right (Update Event):  
-```
+```javascript
 /*Let's make the sprite change if the direction changes*/
 if(this.hspeed<0 && this.sprite!=spr_player_left)
     this.sprite=spr_player_left;
@@ -111,13 +111,13 @@ Enemies are the coolest thing in the world, because a game without any dificulti
 ![Enemies! Time to create :D](http://i.imgur.com/5uyXqZv.png)  
   
 Let's make it walk and let's create a timer (Create Event):  
-```
+```javascript
 this.hspeed=4;
 this.timer = 90;
 ```  
   
 Now let's go to the update event and make it change the direction when the timer is over:  
-```
+```javascript
 if(this.timer>0)
     this.timer--;
 else
@@ -135,21 +135,21 @@ else if(this.hspeed<0 && this.sprite != spr_enemy_left)
 Now let's go to the Create Event of the room r_lvl1 and define a global variable called score: `global.score = 0;`  
   
 Ok, time to make the player detect collisions with it. Let's move to the player's Update Event:  
-```
+```javascript
 /*Let's make it colide with the enemy*/
-check_collision_object(this,"o_enemy",function(i)
+check_collision_object(this,"o_enemy",function(other)
 {
-    if(this.vspeed>0)
-    {
-        room_actual.o_enemy[i].destroy();
-        this.vspeed = -9;
-        global.score+=1;
-    }
-    else
-    {
-        /*GAME OVER*/
-        room_goto(r_lvl1);
-    }
+	if(this.vspeed>0)
+	{
+		other.destroy();
+		this.vspeed = -9;
+		global.score+=1;
+	}
+	else
+	{
+		/*GAME OVER*/
+		room_goto(r_lvl1);
+	}
 });
 ```  
   
@@ -168,7 +168,7 @@ Then, let's create a win custom script:
 ![Creating a script](http://i.imgur.com/2jaTs6Z.png)  
   
 Open it up and hit the edit button. Now we'll program what is going to happen if someone wins.  
-```
+```javascript
 function gameWin()
 {
     alert("You won! Your score: "+global.score);
@@ -177,7 +177,7 @@ function gameWin()
 ```  
   
 Let's move to the player's Update Event again to program the collision with the flag:  
-```
+```javascript
 /*Let's make it colide with the flag*/
 check_collision_object(this,"o_flag",function(i)
 {
@@ -193,7 +193,7 @@ Ok, that was pretty cool, but is so small! I wanna create something bigger...
 Oh yeah, now I'm going to make this 20% cooler. C'mon:  
 
 Click in "Project >> Project Options" and then, change the map width to 1400. Hit ok and let's create a new script. Add the following there:  
-```
+```javascript
 function updateCamera(_this)
 {
     if(_this.x-room_actual.camera.width/2>0 && _this.x+room_actual.camera.width/2<map.width)
@@ -202,7 +202,7 @@ function updateCamera(_this)
 ```  
   
 Now let's go back to the player's Update Event and add this there:  
-```
+```javascript
 /*Updates the camera position*/
 updateCamera(this);
 if(this.x<=0 && this.hspeed<0)
