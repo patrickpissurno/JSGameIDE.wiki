@@ -19,7 +19,9 @@ Example: `drawSprite(x, y, spr); //Draws the variable "spr", in the position (x,
 The _drawSpriteExt_ function is used to draw a _sprite_ into the canvas with more options.  
 Example:
 ```javascript
-//Draws the frame "id" of the sprite "spr", in the position (x,y), with a custom angle (in degrees) and a scale of scaleX and scaleY (where 1 is the default value).
+//Draws the frame "id" of the sprite "spr", in the position (x,y), with a
+//custom angle (in degrees) and a scale of scaleX and scaleY (where 1 is
+//the default value).
 drawSpriteExt(x, y, width, height, spr[Math.round(id)], angle, scaleX, scaleY);
 ```
 PS: The _width_ and _height_ parameters are necessary and must be equals to the sprite ones (otherwise you might expect alignment bugs).
