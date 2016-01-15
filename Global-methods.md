@@ -43,13 +43,13 @@ Example 2: `this.myPlayer = instance_create(x,y,obj_player);`
 ###  Check Collision Object:
 The _check_collision_object_ function is used to check whether a instance is colliding with any of the instances of an _object_. This function performs an action each time a instance is hit.  
 Example:
-```
+```javascript
 //Checks the collision between this instance and all the instances of the
 //object "o_enemy", then destroys the instance (who collided)  and adds 1
 //to the "global.score" variable for each instance who collided.
-check_collision_object(this,"o_enemy",function(i)
+check_collision_object(this,"o_enemy",function(other)
 {
-    room_actual.o_enemy[i].destroy();
+    other.destroy();
     global.score++;
 });
 ```
