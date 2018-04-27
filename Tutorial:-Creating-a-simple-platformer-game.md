@@ -105,7 +105,7 @@ Let's test :D
   
 Now we need to create the enemies MuahAHhauahauHau  
   
-###Fifth Step:
+### Fifth Step:
 Enemies are the coolest thing in the world, because a game without any dificulties easily becomes boring. Let's create another object called "o_enemy".  
   
 ![Enemies! Time to create :D](http://i.imgur.com/5uyXqZv.png)  
